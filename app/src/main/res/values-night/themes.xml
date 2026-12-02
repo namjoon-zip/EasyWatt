@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EasyWatt"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">#212824</item>
+
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#E5CD86</item>
+
+        <item name="colorOnSecondary">#212824</item>
+
+        <item name="android:windowBackground">#F7F6F2</item>
+
+        <item name="android:statusBarColor">#F7F6F2</item>
+
+        <item name="android:navigationBarColor">#F7F6F2</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <item name="android:fontFamily">sans-serif</item>
+
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F6F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EasyWatt."
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#212824"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="16dp"
+            android:text="About the application"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#212824"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_result"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/student_photo"
+                android:scaleType="centerCrop"
+                android:contentDescription="Student photograph"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:text="CLARA CHRISTOPHER"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:text="2024246852\nCDCS2405C\n\nICT602\nMobile Technology and Development"
+                android:textColor="#E5CD86"
+                android:textSize="15sp"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:text="ABOUT EASYWATT\n\nEasyWatt estimates monthly electricity bills based on electricity usage and rebate percentage. Users can save and manage their records using SQLite."
+            android:textColor="#212824"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:text="HOW TO USE\n\n1. Select a month.\n\n2. Enter usage from 1 to 1000 kWh.\n\n3. Select a rebate from 0% to 5%.\n\n4. Calculate and save the bill.\n\n5. Open Bill History to view, edit or delete records."
+            android:textColor="#212824"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:id="@+id/textGithub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:padding="20dp"
+            android:textColor="#365447"
+            android:textSize="14sp"/>
+
+        <Button
+            android:id="@+id/buttonGithub"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:text="Visit GitHub"
+            android:textAllCaps="false"
+            android:backgroundTint="#E5CD86"
+            android:textColor="#212824"/>
+
+        <Button
+            android:id="@+id/buttonBack"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Back to calculator"
+            android:textAllCaps="false"
+            android:backgroundTint="#212824"
+            android:textColor="#FFFFFF"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:text="© 2026 Clara Christopher.\nAll rights reserved."
+            android:textColor="#747971"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+</ScrollView>
